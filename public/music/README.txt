@@ -1,1 +1,0 @@
-Place a licensed wedding instrumental MP3 here and name it wedding-melody.mp3. Audio is not included in this project.
